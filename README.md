@@ -4,7 +4,7 @@
 
 ![咩薪薪身穿红色醒狮马甲撒金币，戴上圣诞帽送礼物](Docs/preview.png)
 
-**[下载咩薪薪 1.0.0 · Mac 通用版](https://github.com/yangshuwei313-aipm/miexinxin/raw/refs/heads/main/Downloads/MieXinXin-macOS.zip)**
+**[下载咩薪薪 1.0.0 · Mac 通用版](https://raw.githubusercontent.com/yangshuwei313-aipm/miexinxin/main/Downloads/MieXinXin-macOS.zip)**
 
 适用于 macOS 12 及以上版本，支持 Apple 芯片和 Intel。独立运行，无需 ChatGPT 账号或网络连接。
 
